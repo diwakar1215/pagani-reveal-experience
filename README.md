@@ -10,7 +10,9 @@
 
 **An ultra-smooth, 120 FPS GPU-accelerated cinematic product reveal homepage engineered for the Pagani Huayra BC.**
 
-[Live Demo](http://localhost:5173) • [Key Features](#-key-features) • [Performance Architecture](#-performance-architecture) • [Getting Started](#-getting-started)
+### 🌐 [Live Experience Demo](https://pagani-reveal-experience.vercel.app/)
+
+[Live Demo](https://pagani-reveal-experience.vercel.app/) • [Key Features](#-key-features) • [Performance Architecture](#-performance-architecture) • [Getting Started](#-getting-started)
 
 </div>
 
@@ -44,6 +46,7 @@ Instead of a generic dealership template, the website delivers a tactile, scroll
 |---|---|
 | **Framework** | [React 19](https://react.dev/) + [TypeScript](https://www.typescriptlang.org/) |
 | **Build Tool** | [Vite 6](https://vitejs.dev/) |
+| **Deployment** | [Vercel](https://pagani-reveal-experience.vercel.app/) |
 | **Styling** | [Tailwind CSS 3.4](https://tailwindcss.com/) + Custom Glassmorphism & Studio Shaders |
 | **Rendering** | HTML5 Canvas 2D Direct Blitting (`desynchronized: true`, GPU Bitmaps) |
 | **Icons** | [Lucide React](https://lucide.dev/) |
